@@ -1,0 +1,42 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: pink;
+}
+
+.login-box {
+    margin-top: 100px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.card {
+    background: white;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+img {
+    width: 400px;
+}
